@@ -1,0 +1,27 @@
+{
+  "name": "lru-cache-sistema",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Sistema de cache LRU implementado do zero em TypeScript",
+  "main": "dist/lru-cache.js",
+  "types": "dist/lru-cache.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "benchmark": "tsx lru-cache.ts",
+    "test": "tsx lru-cache.test.ts"
+  },
+  "keywords": [
+    "lru",
+    "cache",
+    "typescript",
+    "performance"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^25.0.3",
+    "ts-node": "^10.9.2",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  }
+}
